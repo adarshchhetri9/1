@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Country Delight 30 g High Protein Cow Milk",
+    "price": 51,
+    "unit": "450 ml",
+    "image": "https://cdn.grofers.com/da/cms-assets/cms/product/05739f52-31d4-4ad1-80c3-fd2091d5990e.png",
+    "available": true,
+    "platform": "Blinkit",
+    "productUrl": "https://blinkit.com/prn/country-delight-30-g-high-protein-cow-milk/prid/735586"
+  },
+  {
+    "name": "Amul Taaza Toned Milk",
+    "price": 29,
+    "unit": "500 ml",
+    "image": "https://cdn.grofers.com/da/cms-assets/cms/product/5734b087-3ad9-485f-bbe2-52079cd9e35d.png",
+    "available": true,
+    "platform": "Blinkit",
+    "productUrl": "https://blinkit.com/prn/amul-taaza-toned-milk/prid/19512"
+  },
+  {
+    "name": "Amul Gold Full Cream Milk",
+    "price": 69,
+    "unit": "1 ltr",
+    "image": "https://cdn.grofers.com/da/cms-assets/cms/product/74b0d3be-111c-4342-ac27-43fd7bb54793.png",
+    "available": true,
+    "platform": "Blinkit",
+    "productUrl": "https://blinkit.com/prn/amul-gold-full-cream-milk/prid/561268"
+  },
+  {
+    "name": "Mother Dairy Toned Milk",
+    "price": 29,
+    "unit": "500 ml",
+    "image": "https://cdn.grofers.com/da/cms-assets/cms/product/a538dae1-f4a3-49c9-aaf0-586b2855f825.png",
+    "available": true,
+    "platform": "Blinkit",
+    "productUrl": "https://blinkit.com/prn/mother-dairy-toned-milk/prid/19925"
+  },
+  {
+    "name": "Country Delight Cow Fresh Milk",
+    "price": 46,
+    "unit": "450 ml",
+    "image": "https://cdn.grofers.com/da/cms-assets/cms/product/b91b3590-34ae-4f9b-a53a-6951452fb937.png",
+    "available": true,
+    "platform": "Blinkit",
+    "productUrl": "https://blinkit.com/prn/country-delight-cow-fresh-milk/prid/637875"
+  },
+  {
+    "name": "Amul Cow Milk",
+    "price": 30,
+    "unit": "500 ml",
+    "image": "https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1770981407245-4.png",
+    "available": true,
+    "platform": "Blinkit",
+    "productUrl": "https://blinkit.com/prn/amul-cow-milk/prid/160704"
+  },
+  {
+    "name": "Amul Buffalo A2 Milk",
+    "price": 38,
+    "unit": "500 ml",
+    "image": "https://cdn.grofers.com/da/cms-assets/cms/product/1ded64a0-9f20-4a1d-8211-156f221b377b.png",
+    "available": true,
+    "platform": "Blinkit",
+    "productUrl": "https://blinkit.com/prn/amul-buffalo-a2-milk/prid/522807"
+  },
+  {
+    "name": "Amul Taaza Homogenised Toned Milk",
+    "price": 75,
+    "unit": "1 ltr",
+    "image": "https://cdn.grofers.com/da/cms-assets/cms/product/9a4088cc-db19-4add-b3ce-2edd4d09f4ae.png",
+    "available": true,
+    "platform": "Blinkit",
+    "productUrl": "https://blinkit.com/prn/amul-taaza-homogenised-toned-milk/prid/176"
+  },
+  {
+    "name": "Sunfeast Baked Creations Turkish Oats & Hazelnut Cookies",
+    "price": 119,
+    "unit": "6 x 20 g",
+    "image": "https://cdn.grofers.com/da/cms-assets/cms/product/rc-upload-1771693768680-4.png",
+    "available": true,
+    "platform": "Blinkit",
+    "productUrl": "https://blinkit.com/prn/sunfeast-baked-creations-turkish-oats-hazelnut-cookies/prid/572236"
+  },
+  {
+    "name": "Amul Lactose Free Milk",
+    "price": 25,
+    "unit": "250 ml",
+    "image": "https://cdn.grofers.com/da/cms-assets/cms/product/87c1c525-750e-475f-91d1-f155026ddaa1.png",
+    "available": true,
+    "platform": "Blinkit",
+    "productUrl": "https://blinkit.com/prn/amul-lactose-free-milk/prid/206314"
+  },
+  {
+    "name": "Mother Dairy Full Cream Milk",
+    "price": 35,
+    "unit": "500 ml",
+    "image": "https://cdn.grofers.com/da/cms-assets/cms/product/c1d65f38-031a-4028-8bf6-a5fc2f0e288d.png",
+    "available": true,
+    "platform": "Blinkit",
+    "productUrl": "https://blinkit.com/prn/mother-dairy-full-cream-milk/prid/19924"
+  },
+  {
+    "name": "Mother Dairy Cow Milk",
+    "price": 59,
+    "unit": "1 ltr",
+    "image": "https://cdn.grofers.com/da/cms-assets/cms/product/445dd501-cb9c-4595-bc6e-341913ccdd32.png",
+    "available": true,
+    "platform": "Blinkit",
+    "productUrl": "https://blinkit.com/prn/mother-dairy-cow-milk/prid/560906"
+  },
+  {
+    "name": "Amul Moti Toned Milk (90 Days Shelf Life)",
+    "price": 32,
+    "unit": "450 ml",
+    "image": "https://cdn.grofers.com/da/cms-assets/cms/product/eb2ba2ce-96fd-43cb-acc0-2a04ff6b810d.png",
+    "available": true,
+    "platform": "Blinkit",
+    "productUrl": "https://blinkit.com/prn/amul-moti-toned-milk-90-days-shelf-life/prid/34778"
+  },
+  {
+    "name": "Amul Taaza Toned Milk - Pack of 2",
+    "price": 32,
+    "unit": "2 x 200 ml",
+    "image": "https://cdn.grofers.com/da/cms-assets/cms/product/ce70d80f-bb6d-4aea-b1b2-eba9b30bf0ac.png",
+    "available": true,
+    "platform": "Blinkit",
+    "productUrl": "https://blinkit.com/prn/amul-taaza-toned-milk-pack-of-2/prid/485113"
+  },
+  {
+    "name": "Amul Gold Milk",
+    "price": 80,
+    "unit": "1 ltr",
+    "image": "https://cdn.grofers.com/da/cms-assets/cms/product/8b6b5194-6eaa-4db2-9257-2d27ad931303.png",
+    "available": true,
+    "platform": "Blinkit",
+    "productUrl": "https://blinkit.com/prn/amul-gold-milk/prid/179"
+  },
+  {
+    "name": "Amul Slim 'n' Trim Skimmed Milk (Zero Cholesterol)",
+    "price": 82,
+    "unit": "1 ltr",
+    "image": "https://cdn.grofers.com/da/cms-assets/cms/product/c1fb14c1-2f67-4fa1-bee8-04f68c8cd8e9.png",
+    "available": true,
+    "platform": "Blinkit",
+    "productUrl": "https://blinkit.com/prn/amul-slim-n-trim-skimmed-milk-zero-cholesterol/prid/177181"
+  },
+  {
+    "name": "Mother Dairy Toned Toned Milk",
+    "price": 57,
+    "unit": "1 ltr",
+    "image": "https://cdn.grofers.com/da/cms-assets/cms/product/177bd3b0-3d4a-49f4-9989-14b60f2f11ed.png",
+    "available": true,
+    "platform": "Blinkit",
+    "productUrl": "https://blinkit.com/prn/mother-dairy-toned-toned-milk/prid/104666"
+  },
+  {
+    "name": "Nestle a+ Toned Milk",
+    "price": 108,
+    "unit": "1 ltr",
+    "image": "https://cdn.grofers.com/da/cms-assets/cms/product/d72751f9-e17e-4942-aa8d-0eda5d43ed90.png",
+    "available": true,
+    "platform": "Blinkit",
+    "productUrl": "https://blinkit.com/prn/nestle-a-toned-milk/prid/138836"
+  },
+  {
+    "name": "Mother Dairy FIT Life Homogenized Double Toned Milk (450 ml)",
+    "price": 32,
+    "unit": "450 ml",
+    "image": "https://cdn.grofers.com/da/cms-assets/cms/product/af0e692b-af5a-464f-8766-59ce4b4ad95c.png",
+    "available": true,
+    "platform": "Blinkit",
+    "productUrl": "https://blinkit.com/prn/mother-dairy-fit-life-homogenized-double-toned-milk-450-ml/prid/207766"
+  },
+  {
+    "name": "Mother Dairy FIT Life Homogenized Double Toned Milk",
+    "price": 10,
+    "unit": "115 ml",
+    "image": "https://cdn.grofers.com/da/cms-assets/cms/product/633464b4-cd75-4eca-ac3b-600eb48619e5.png",
+    "available": true,
+    "platform": "Blinkit",
+    "productUrl": "https://blinkit.com/prn/mother-dairy-fit-life-homogenized-double-toned-milk/prid/313420"
+  }
+]
